@@ -27,3 +27,4 @@ handouts/
 | 2   | 3   | [d03_nvlink_nvswitch_c2c.md](w02/d03_nvlink_nvswitch_c2c.md) | NVLink 物理層與記憶體語義、NVSwitch、SHARP、NVLink-C2C | 2026-11-24 |
 | 2   | 4   | [d04_gpudirect_dma.md](w02/d04_gpudirect_dma.md) | DMA 委託模型、GPUDirect P2P／RDMA／Storage、GDS 前提與「兩倍」口徑 | 2026-11-24 |
 | 2   | 5   | [d05_hgx_data_path.md](w02/d05_hgx_data_path.md) | 整合：HGX 八卡資料路徑、為什麼 1 GPU 配 1 NIC、拓撲實查、CXL 一瞥 | 2026-11-24 |
+| 5   | 1   | [d01_infiniband_rdma.md](w05/d01_infiniband_rdma.md) | InfiniBand 速率代際、RDMA 與 QP、信用流控、子網管理器、Fat Tree | 2026-12-08 |
