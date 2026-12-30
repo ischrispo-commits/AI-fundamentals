@@ -6,7 +6,7 @@
 | ------ | -------------------------------------------------------------------- | ---------------------------- | ---- | ------ |
 | 第一本 | [module1_hardware_essentials.md](module1_hardware_essentials.md)     | 硬體與系統（第 1～3 週）     | 15   | 完成   |
 | 第二本 | [module2_cluster_cloud_essentials.md](module2_cluster_cloud_essentials.md) | 集群、網路與雲原生（第 4～6 週） | 15   | 完成   |
-| 第三本 | module3_llm_inference_essentials.md                                  | LLM、訓練與推理（第 8～10 週） | 15   | 製作中 |
+| 第三本 | [module3_llm_inference_essentials.md](module3_llm_inference_essentials.md) | LLM、訓練與推理（第 8～10 週） | 15   | 完成   |
 | 第四本 | module4_apps_gtm_essentials.md                                       | 應用層與 GTM（第 11～12 週） | 8    | 製作中 |
 
 ## 怎麼用
