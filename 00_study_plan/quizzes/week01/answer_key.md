@@ -90,7 +90,7 @@
 | W15 | W01D04-K6             | 錯。with sparsity 假設權重 2:4 結構化稀疏，dense GEMM 要用一半的數字。                                                                                                                                      | 07_a100_architecture.md:75-77,161-173  |
 | W16 | W01D01-K3             | 同一 warp 內 thread 走不同分支時，兩路串行、閒置 thread 不做有用工作；成本來自 SIMT 共用一條指令流。                                                                                                        | 01_gpu_characteristics.md:151-160      |
 | W17 | W01D02-K6；W01D04-K3  | HBM2e：每堆疊位寬不變、堆疊數 +25%、每 pin 速率 +81%。NVLink 3.0：每鏈路信號對 8 → 4（每鏈路頻寬維持 25 GB/s，靠更高單對速率），鏈路數 6 → 12，所以 300 → 600 GB/s。共同邏輯：少每條線的寬度、多條數，提升總並發與可路由性。 | 01_hbm_evolution.md:58-70；nvlink_intro.md:52-61 |
-| W18 | W01D02-K5；W01D05-K3  | 6 × 1.0 TB/s = 6.0 TB/s。相對 H100（3.35 TB/s）頻寬高 1.8×，若容量也更大（HBM3e 堆疊通常更大），偏向推理（decode 受頻寬限制）；但下定論缺：算力（TFLOPS）、顯存容量、互連（NVLink 代別）、功耗與價格。          | 01_hbm_evolution.md:38-56；10_ai_related_course/kv_cache_course/01-kv-cache-basics/syllabus.md:52-53 |
+| W18 | W01D02-K5；W01D05-K3  | 6 × 1.0 TB/s = 6.0 TB/s。相對 H100（3.35 TB/s）頻寬高 1.8×，若容量也更大（HBM3e 堆疊通常更大），偏向推理（decode 受頻寬限制）；但下定論缺：算力（TFLOPS）、顯存容量、互連（NVLink 代別）、功耗與價格。          | 01_hbm_evolution.md:38-56；10_ai_related_course/kv_cache_course/01-kv-cache-basics/syllabus.md:51 |
 | W19 | W01D05-K3             | 要素：結論先講（推理服務 decode 階段受顯存容量與頻寬限制，不是算力）；數字口徑（H200 141 GB／4.8 TB/s vs H100 80 GB／3.35 TB/s，廠商規格）；意義（更大 batch 與 KV cache、更長上下文、更少卡）；下一步（給模型大小、上下文長度、併發數，我們算一張 sizing 表）。 | 05_pcie_nvlink_speed_reference.md:48-62 |
 | W20 | W01D03-K6；W01D04-K8  | 評分要素：三個數字來源各自講清；為什麼系統形態少 6～9 GB 是慣例（GB200 192 vs 186）；「初步規格」的風險提示；結尾給客戶一句可用的話。                                                                        | nvidia_gb300.md:33-39；05_pcie_nvlink_speed_reference.md:66-68 |
 

@@ -47,6 +47,7 @@
 | [quizzes/week01/](quizzes/week01/README.md)                      | 第 1 週完整題庫：前測、每日測驗 ×4、週測、解答、K 點清單                            |
 | [quizzes/interview_bank_module1.md](quizzes/interview_bank_module1.md) | 模組一模擬面試題庫（英文提問、中文要點）                                       |
 | [handouts/](handouts/README.md)                                  | 講義、作業、週反思、錄音的存放處（由 skill 產生與索引）                             |
+| [essentials/](essentials/README.md)                              | 精華版：四個模組各一本，53 天每天一頁，含 BD 說法與面試要點                         |
 | [templates/](templates/)                                         | 錯題本、週反思模板                                                               |
 
 ## 與上游的關係

@@ -58,7 +58,7 @@ W01D04-K8 | 3 | 任何數字標來源與日期；同一規格可能有宣傳口�
 ```text
 W01D05-K1 | 1 | 延遲量級：Math < 1 ns；SRAM／L1 15～30 ns；DRAM／HBM 250～350 ns；GPU-GPU NVLink 80～250 ns；Host-Device PCIe 1～3 µs；kernel launch 5～15 µs | 01_hardware_architecture/performance/ai_latency_pyramid.md:116-130 | 工程師
 W01D05-K2 | 3 | 傳輸時間 = Latency + Size ÷ Bandwidth；小資料看延遲、大資料看頻寬 | ai_latency_pyramid.md:134-139 | 工程師、TAM
-W01D05-K3 | 4 | 推理 decode 在典型小 batch、長上下文下受記憶體頻寬限制，因此 HBM 容量與頻寬（如 H200 141 GB／4.8 TB/s）常比 TFLOPS 更決定推理能跑多大；大 batch 可能轉為 compute-bound | 10_ai_related_course/kv_cache_course/01-kv-cache-basics/syllabus.md:52-53；05_pcie_nvlink_speed_reference.md:48-62 | CxO、PMM
+W01D05-K3 | 4 | 推理 decode 在典型小 batch、長上下文下受記憶體頻寬限制，因此 HBM 容量與頻寬（如 H200 141 GB／4.8 TB/s）常比 TFLOPS 更決定推理能跑多大；大 batch 可能轉為 compute-bound | 10_ai_related_course/kv_cache_course/01-kv-cache-basics/syllabus.md:51；05_pcie_nvlink_speed_reference.md:48-62 | CxO、PMM
 W01D05-K4 | 3 | NVLink 必要場景：張量並行（每層 all-reduce）、MoE all-to-all、超過單卡顯存的模型；非必要：單卡推理、資料並行（瓶頸在節點間網路）、小模型 LoRA | nvlink_intro.md:217-229 | TAM、業務
 W01D05-K5 | 3 | MIG 用於多租戶推理可避免多個服務競爭同一 GPU；一張 A100-80GB 可切 7 × 1g.10gb | 07_a100_architecture.md:136-150 | TAM
 ```
