@@ -24,6 +24,7 @@ W01D02-K4 | 1 | HBM 代際與代表 GPU：V100 HBM2 4 堆疊 900 GB/s；A100 HBM
 W01D02-K5 | 3 | 總頻寬 = 堆疊數 × 每堆疊頻寬；A100：5 × 1024 bits × 1.593 GHz × 2（DDR）÷ 8 = 2039 GB/s | 01_hbm_evolution.md:50-56 | 工程師
 W01D02-K6 | 2 | A100 對 V100：位寬 +25%（4 → 5 堆疊）、每 pin 數據率 +81%（1.76 → 3.19 Gbps/pin），相乘得 2.3× 頻寬；設計邏輯是「減少每鏈路信號線、增加鏈路數」，與 NVLink 3.0 一脈相承 | 01_hbm_evolution.md:58-70 | 工程師、CxO
 W01D02-K7 | 1 | V100 每個 SM 有 65536 個 4-byte 暫存器；register file 分 32 個 bank 對應 warp 的 32 個 thread | 02_gpu_memory.md:9-11,48 | 工程師
+W01D02-K8 | 2 | 同一張 A100 量顯存頻寬：cudaMemcpy 走 Copy Engine 約 818 GB/s（理論 40%），SM 驅動的 kernel 讀寫約 1453 GB/s（71%）；量法決定看到的數字 | 01_hbm_evolution.md:79-82 | TAM、Demo
 ```
 
 ## D3（11/18）A100 → H100 → B200/B300 代際、Tensor Core 精度、MIG

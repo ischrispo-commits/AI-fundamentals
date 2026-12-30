@@ -9,7 +9,7 @@
 | 11/20（五） | [d05_quiz.md](d05_quiz.md)                 | 10 分鐘 | 回收 D4（規格表素養）+ D2 間隔              |
 | 11/21（六） | [d06_weekly_quiz.md](d06_weekly_quiz.md)   | 45 分鐘 | 週測 20 題，含客戶信與 3 分鐘口說            |
 | 全週        | [answer_key.md](answer_key.md)             | —       | 解答、來源、錯因、精緻化提問                 |
-| 全週        | [k_points.md](k_points.md)                 | —       | 本週 35 個可測知識點，出題與講義的共同依據   |
+| 全週        | [k_points.md](k_points.md)                 | —       | 本週 36 個可測知識點，出題與講義的共同依據   |
 
 施測流程：閉卷 → 作答 → 填信心 → 對答案 → 四格歸類（[02_assessment_spec.md §5](../../02_assessment_spec.md)）→ 錯題進 [錯題本](../../templates/error_log.md) → 口說題錄音存 `handouts/w01/audio/`。
 
