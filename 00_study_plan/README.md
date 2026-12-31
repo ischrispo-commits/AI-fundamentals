@@ -43,12 +43,13 @@
 | [01_syllabus.md](01_syllabus.md)                                 | 課程總綱：基本資訊、教學目標、邊界、指定閱讀、12 週安排、作業與考試日期、評分與規定 |
 | [02_assessment_spec.md](02_assessment_spec.md)                   | 測驗規格：體系、K 點、七種題型、組卷配方、Leitner 間隔、信心校準、解答格式、評分表   |
 | [03_role_competency_map.md](03_role_competency_map.md)           | 四職缺 × 能力 × 面試題型 × 作業對應；JD 關鍵字；作品集組合；自我定位問卷            |
+| [04_top_performer_playbook.md](04_top_performer_playbook.md)     | 頂尖做法手冊：七個習慣、作業頂尖版、每週節奏（不加時數）、新手／合格／頂尖自評       |
 | [roadmap.html](roadmap.html)                                     | 視覺化 12 週路線圖與進度勾選（存於瀏覽器 localStorage）                             |
 | [quizzes/week01/](quizzes/week01/README.md)                      | 第 1 週完整題庫：前測、每日測驗 ×4、週測、解答、K 點清單                            |
 | [quizzes/interview_bank_module1.md](quizzes/interview_bank_module1.md) | 模組一模擬面試題庫（英文提問、中文要點）                                       |
 | [handouts/](handouts/README.md)                                  | 講義、作業、週反思、錄音的存放處（由 skill 產生與索引）                             |
 | [essentials/](essentials/README.md)                              | 精華版：四個模組各一本，53 天每天一頁，含 BD 說法與面試要點                         |
-| [templates/](templates/)                                         | 錯題本、週反思模板                                                               |
+| [templates/](templates/)                                         | 錯題本、週反思、異議庫、市場觀察模板                                             |
 
 ## 與上游的關係
 
